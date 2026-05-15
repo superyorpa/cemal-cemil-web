@@ -1,0 +1,133 @@
+* {
+    font-family: "DM Sans", sans-serif;
+}
+
+/* Style Navbar */
+.navbar {
+    background-color: #009031;
+    padding: 25px 50px;
+}
+
+.navbar-brand img {
+    width: 80px;
+    height: 80px;
+}
+
+.nav-item .nav-link {
+    color: white;
+    font-weight: 500;
+}
+
+.nav-item .nav-link:hover {
+    color: #FF9900;
+    transform: translateY(2px);
+    transition: .2s ease;
+}
+
+.user-cart ul li {
+    list-style: none;
+}
+
+
+
+/* Style Home */
+.home-section {
+    padding: 70px;
+    background-color: #009031;
+    height: 78vh;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.home-section .text-home .text-lit {
+    border: 2px solid #ffff;
+    font-size: 1.1em;
+}
+
+.home-section .text-home .title-home {
+    font-weight: bold;
+    font-size: 4em;
+    width: 700px;
+}
+
+.home-section .text-home .title-home span {
+    color: #FF9900;
+}
+
+.home-section .text-home .subTitle-home {
+    width: 700px;
+    font-weight: 400;
+}
+
+.home-section .text-home .btn-home {
+    background-color: #FF9900;
+    width: 190px;
+    height: 45px;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.img-home img {
+    margin-left: 130px;
+    filter: drop-shadow(2px 3px 5px #2b2b2b);
+}
+
+/* Style Benefit */
+.benefit-section {
+    display: flex;
+    justify-content: space-around;
+}
+
+.benefit-section,
+.benefit-one,
+.benefit-two,
+.benefit-three,
+.title-benefit {
+    font-size: 1.15em;
+    font-weight: bold;
+    color: #009031;
+}
+
+.benefit-section,
+.benefit-one,
+.benefit-two,
+.benefit-three,
+.subTitle-benefit {
+    font-weight: 400;
+    color: #606060;
+}
+
+
+/* Style About */
+.about-section {
+    background-color: #009031;
+    display: flex;
+    align-items: center;
+    padding: 50px 80px 50px 80px;
+    border-radius: 30px;
+}
+
+.about-section .headline-about {
+    font-size: 3em;
+    width: 530px;
+    font-family: "Days One", sans-serif;
+    color: #ffff;
+}
+
+.about-section .headline-about span {
+    font-family: "Days One", sans-serif;
+    color: #FF9900;
+}
+
+.about-section .subTitle-about {
+    font-size: 1.3em;
+    font-weight: 400;
+    text-align: justify;
+}
+
+.about-section .btn-about {
+    background-color: #ffff;
+    font-size: 1.2em;
+    color: #009031;
+    width: 170px;
+}
