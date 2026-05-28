@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background-color: #ffffff;
+}
+
+.profile-page {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    background-color: #ffffff;
+    padding: 24px;
+}
+
+/* Tombol Back */
+.btn-back {
+    position: absolute;
+    top: 36px;
+    left: 35px;
+    width: 55px;
+    height: 55px;
+    background-color: #009031;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 16px;
+    border: 1.5px solid #ff9900;
+    z-index: 999;
+}
+
+.btn-back:hover {
+    background-color: #007d2a;
+    color: #ffffff;
+}
+
+/* Wrapper Profile */
+.profile-wrapper {
+    width: 100%;
+    min-height: calc(100vh - 48px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    flex-direction: column;
+}
+
+/* Form */
+.profile-form {
+    width: min(100%, 340px);
+}
+
+.profile-form .form-label {
+    color: #5f5f5f;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.profile-form .form-control {
+    min-height: 40px;
+    background-color: #d9d9d9;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.profile-form .form-control:focus {
+    background-color: #d9d9d9;
+    border: 2px solid #0099ff;
+    box-shadow: none;
+}
+
+.btn-simpan {
+    background-color: #009031;
+    color: #ffffff;
+    border: 1.5px solid #ff9900;
+    border-radius: 5px;
+    min-height: 36px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 1px;
+}
+
+.btn-simpan:hover {
+    background-color: #007d2a;
+    color: #ffffff;
+}
+
+.btn-logout {
+    background-color: #dc3545;
+    color: #ffffff;
+    border-radius: 5px;
+    min-height: 36px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-logout:hover {
+    background-color: #bb2d3b;
+    color: #ffffff;
+}
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+    .btn-back {
+        top: 28px;
+        left: 28px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .profile-img img {
+        width: 135px;
+        height: auto;
+    }
+}
+
+@media (max-width: 576px) {
+    .profile-page {
+        padding: 18px;
+    }
+
+    .btn-back {
+        top: 18px;
+        left: 18px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .btn-back img {
+        width: 10px;
+    }
+
+    .profile-wrapper {
+        min-height: calc(100vh - 36px);
+        padding: 70px 0 20px;
+    }
+
+    .profile-form {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .profile-img img {
+        width: 120px;
+    }
+}
+
+@media (max-width: 360px) {
+    .profile-page {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}

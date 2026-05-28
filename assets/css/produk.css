@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+
+    color: #222;
+}
+
+/* Halaman Produk */
+.produk-page {
+    min-height: 100vh;
+    padding: 85px 0 60px;
+    border-top: 2px solid #00923f;
+}
+
+.header-produk {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Judul */
+.page-title {
+    font-size: 50px;
+    font-weight: 800;
+    color: #00923f;
+    margin-bottom: 10px;
+}
+
+.page-title span {
+    color: #ff9700;
+}
+
+.page-subtitle {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #00923f;
+    margin-bottom: 0;
+}
+
+/* Top Action */
+.top-action {
+    display: flex;
+    margin-left: 140px;
+    gap: 12px;
+}
+
+.search-box {
+    width: 370px;
+    height: 50px;
+    background-color: #00923f;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 0 7px 0 18px;
+    border: 2px solid #FF9900;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.search-box input::placeholder {
+    color: #ffffff;
+}
+
+.search-box button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-order {
+    background-color: #00923f;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: 2px solid #ff9700;
+}
+
+.btn-order:hover {
+    background-color: #007a35;
+    color: #ffffff;
+}
+
+.btn-info-custom {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #ff9700;
+    background-color: #00923f;
+}
+
+.btn-info-custom a {
+    color: #ffff;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.btn-info-custom:hover {
+    background-color: #007a35;
+    color: #ffffff;
+}
+
+/* Product Card */
+.card-produk {
+    border-style: none;
+    background-color: #fff;
+    filter: drop-shadow(0px 2px 4px #cfcfcf);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.card-produk .card-img-top {
+    width: 160px;
+    margin-left: 27px;
+    padding-bottom: 8px;
+}
+
+.card-produk .card-title {
+    color: #009031;
+    font-size: 1.2em;
+}
+
+.card-produk .card-price {
+    font-weight: 700;
+    color: #FF9900;
+    font-size: 1.3em;
+}
+
+.card-produk .card-desc {
+    font-size: .8em;
+    color: #606060;
+}
+
+/* ========================= */
+/* RESPONSIVE PRODUK MOBILE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    /* Container produk */
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    /* Header produk */
+    .header-produk {
+        flex-direction: column;
+        align-items: center !important;
+        text-align: center;
+        gap: 25px;
+        margin-bottom: 35px !important;
+    }
+
+    .page-title {
+        font-size: 2.2em;
+        line-height: 1.2;
+        margin-bottom: 10px;
+    }
+
+    .page-subtitle {
+        font-size: .95em;
+        line-height: 1.6;
+    }
+
+    .page-subtitle br {
+        display: none;
+    }
+
+    /* Search dan tombol info */
+    .top-action {
+        width: 100%;
+        margin-left: 0;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 300px;
+        height: 45px;
+        padding: 0 8px 0 16px;
+    }
+
+    .search-box input {
+        font-size: .9em;
+    }
+
+    .search-box button {
+        width: 30px;
+        height: 30px;
+    }
+
+    .btn-info-custom {
+        width: 45px;
+        height: 45px;
+        flex-shrink: 0;
+    }
+
+    .btn-info-custom a {
+        font-size: 18px;
+        padding: 0;
+    }
+
+    /* Grid produk */
+    .produk {
+        row-gap: 25px;
+    }
+
+    .produk .col-6 {
+        width: 100%;
+    }
+
+    /* Card produk */
+    .card-produk {
+        width: 100% !important;
+        max-width: 280px;
+        margin: 0 auto;
+        padding: 18px;
+    }
+
+    .card-produk .card-img-top {
+        width: 140px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        padding-bottom: 10px;
+    }
+
+    .card-produk .card-title {
+        font-size: 1.1em;
+    }
+
+    .card-produk .card-price {
+        font-size: 1.15em;
+    }
+
+    .card-produk .card-desc {
+        font-size: .8em;
+        line-height: 1.5;
+    }
+
+    /* Dropdown berat dan tombol keranjang */
+    .weight-addCart {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .weight-addCart .dropdown,
+    .weight-addCart .dropdown .dropdown-toggle,
+    .weight-addCart .add-cart {
+        width: 100%;
+    }
+
+    .weight-addCart .dropdown .dropdown-toggle,
+    .weight-addCart .add-cart {
+        font-size: .9em;
+        padding: 7px 10px;
+    }
+
+    .dropdown-menu {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* ========================= */
+/* RESPONSIVE EXTRA SMALL */
+/* ========================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .page-title {
+        font-size: 1.8em;
+    }
+
+    .page-subtitle {
+        font-size: .9em;
+    }
+
+    .top-action {
+        gap: 8px;
+    }
+
+    .search-box {
+        max-width: 255px;
+        height: 42px;
+    }
+
+    .btn-info-custom {
+        width: 42px;
+        height: 42px;
+    }
+
+    .card-produk {
+        max-width: 260px;
+        padding: 16px;
+    }
+
+    .card-produk .card-img-top {
+        width: 125px;
+    }
+
+    .card-produk .card-title {
+        font-size: 1em;
+    }
+
+    .card-produk .card-price {
+        font-size: 1.05em;
+    }
+
+    .card-produk .card-desc {
+        font-size: .75em;
+    }
+}
