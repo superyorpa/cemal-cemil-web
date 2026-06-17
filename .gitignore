@@ -1,0 +1,8 @@
+node_modules/
+.vscode/
+uploads/*
+!uploads/.gitkeep
+!uploads/produk/
+uploads/produk/*
+!uploads/produk/.gitkeep
+*.log
