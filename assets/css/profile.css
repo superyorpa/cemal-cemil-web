@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background-color: #ffffff;
+}
+
+.profile-page {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    background-color: #ffffff;
+}
+
+/* Tombol Back */
+.btn-back {
+    position: absolute;
+    top: 36px;
+    left: 35px;
+    width: 55px;
+    height: 55px;
+    border: 1px solid #FF9900;
+    background: #00923f;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border: 1.5px solid #ff9900;
+    z-index: 10;
+}
+
+.btn-back:hover {
+    background-color: #007d2a;
+    color: #ffffff;
+}
+
+/* Wrapper Profile */
+.profile-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    flex-direction: column;
+}
+
+/* Form */
+.profile-form {
+    width: min(420px, 100%);
+}
+
+.profile-form .form-label {
+    color: #5f5f5f;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.profile-form .form-control {
+    min-height: 38px;
+    background-color: #d9d9d9;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.profile-form .form-control:focus {
+    background-color: #d9d9d9;
+    border: 2px solid #0099ff;
+    box-shadow: none;
+}
+
+.profile-textarea {
+    min-height: 78px;
+    resize: vertical;
+}
+
+.profile-alert {
+    width: min(420px, 100%);
+    margin-bottom: 12px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.profile-alert-error {
+    background: #ffe9e9;
+    color: #b72222;
+}
+
+.profile-alert-success {
+    background: #eaf8ee;
+    color: #009031;
+}
+
+.btn-simpan {
+    background-color: #009031;
+    color: #ffffff;
+    border: 1.5px solid #ff9900;
+    border-radius: 5px;
+    min-height: 34px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 1px;
+}
+
+.btn-simpan:hover {
+    background-color: #007d2a;
+    color: #ffffff;
+}
+
+.btn-logout {
+    background-color: #dc3545;
+    color: #ffffff;
+    border-radius: 5px;
+    min-height: 34px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-logout:hover {
+    background-color: #bb2d3b;
+    color: #ffffff;
+}
+
+/* Responsive Mobile */
+@media (max-width: 576px) {
+    .btn-back {
+        top: 25px;
+        left: 25px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .btn-back img {
+        width: 10px;
+    }
+
+    .profile-wrapper {
+        padding: 20px;
+    }
+
+    .profile-form {
+        width: 100%;
+        max-width: 280px;
+    }
+}
