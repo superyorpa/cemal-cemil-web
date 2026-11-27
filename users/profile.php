@@ -90,7 +90,11 @@ if ($conn) {
 
                 <button type="submit" class="btn btn-simpan w-100">Simpan</button>
 
+<<<<<<< HEAD
                 <a href="../process/logout_pelanggan.php" class="btn btn-logout w-100 mt-2">Logout</a>
+=======
+                <a href="../process/logout_pelanggan.php" class="btn btn-logout w-100 mt-2" onclick="return confirm('Yakin ingin logout?');">Logout</a>
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
             </form>
         </div>
     </div>

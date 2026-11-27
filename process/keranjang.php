@@ -4,7 +4,11 @@ require_once __DIR__ . '/../users/includes/auth.php';
 require_once __DIR__ . '/../config/database.php';
 
 $action = $_POST['action'] ?? $_GET['action'] ?? '';
+<<<<<<< HEAD
 $redirect = $_SERVER['HTTP_REFERER'] ?? '../pages/produk.php';
+=======
+$redirect = $_POST['redirect'] ?? $_GET['redirect'] ?? ($_SERVER['HTTP_REFERER'] ?? '../pages/produk.php');
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 
 function redirect_cart($target)
 {
@@ -17,6 +21,14 @@ if (!isset($_SESSION['cart'])) {
 }
 
 if ($action === 'add') {
+<<<<<<< HEAD
+=======
+    if (!pelanggan_is_logged_in()) {
+        $_SESSION['login_error'] = 'Masuk dulu untuk menambahkan produk ke keranjang.';
+        redirect_cart('../users/login.php?redirect=' . rawurlencode($redirect));
+    }
+
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     $idVarian = (int) ($_POST['id_varian'] ?? 0);
     $qty = max(1, (int) ($_POST['jumlah'] ?? 1));
 

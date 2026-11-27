@@ -8,6 +8,11 @@ if (pelanggan_is_logged_in()) {
 
 $loginError = pelanggan_flash('login_error');
 $loginSuccess = pelanggan_flash('login_success');
+<<<<<<< HEAD
+=======
+$redirect = $_GET['redirect'] ?? '../users/index.php';
+$backUrl = pelanggan_is_logged_in() ? 'index.php' : '../index.php';
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -31,8 +36,15 @@ $loginSuccess = pelanggan_flash('login_success');
 <body>
 
     <div class="login-wrapper">
+<<<<<<< HEAD
         <div class="login-card">
 
+=======
+        <a class="login-back-button" href="<?= e_user($backUrl); ?>" aria-label="Kembali ke beranda">
+            <img src="../assets/img/icon-back.png" alt="icon back" width="15">
+        </a>
+        <div class="login-card">
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
             <!-- Logo -->
             <div class="text-center">
                 <img
@@ -56,6 +68,10 @@ $loginSuccess = pelanggan_flash('login_success');
 
             <!-- Form Login -->
             <form action="../process/proses_login.php" method="POST">
+<<<<<<< HEAD
+=======
+                <input type="hidden" name="redirect" value="<?= e_user($redirect); ?>">
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 
                 <div class="mb-3">
                     <label for="username" class="form-label">Username atau Email</label>

@@ -41,7 +41,11 @@ if ($action === 'create' || $action === 'update') {
     }
 
     if ($action === 'create') {
+<<<<<<< HEAD
         $stmt = mysqli_prepare($conn, 'INSERT INTO keuangan (jenis, tanggal, nominal, keterangan) VALUES (?, ?, ?, ?)');
+=======
+        $stmt = mysqli_prepare($conn, 'INSERT INTO laporan (jenis, tanggal, nominal, keterangan) VALUES (?, ?, ?, ?)');
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
         mysqli_stmt_bind_param($stmt, 'ssds', $jenis, $tanggal, $nominal, $keterangan);
 
         if (mysqli_stmt_execute($stmt)) {
@@ -56,7 +60,11 @@ if ($action === 'create' || $action === 'update') {
         keuangan_redirect('ID laporan tidak valid.', 'error');
     }
 
+<<<<<<< HEAD
     $stmt = mysqli_prepare($conn, 'UPDATE keuangan SET jenis = ?, tanggal = ?, nominal = ?, keterangan = ? WHERE id_keuangan = ?');
+=======
+    $stmt = mysqli_prepare($conn, 'UPDATE laporan SET jenis = ?, tanggal = ?, nominal = ?, keterangan = ? WHERE id_laporan = ?');
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     mysqli_stmt_bind_param($stmt, 'ssdsi', $jenis, $tanggal, $nominal, $keterangan, $id);
 
     if (mysqli_stmt_execute($stmt)) {
@@ -73,7 +81,11 @@ if ($action === 'delete') {
         keuangan_redirect('ID laporan tidak valid.', 'error');
     }
 
+<<<<<<< HEAD
     $stmt = mysqli_prepare($conn, 'DELETE FROM keuangan WHERE id_keuangan = ?');
+=======
+    $stmt = mysqli_prepare($conn, 'DELETE FROM laporan WHERE id_laporan = ?');
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     mysqli_stmt_bind_param($stmt, 'i', $id);
 
     if (mysqli_stmt_execute($stmt)) {

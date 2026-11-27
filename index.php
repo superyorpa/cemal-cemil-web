@@ -9,7 +9,11 @@ if (pelanggan_is_logged_in()) {
 
 $waUrl = 'https://wa.me/6289508279152?text=' . rawurlencode('Halo, saya ingin pesan cemilan Cemal Cemil ala Teh Lilis.');
 $favoriteProducts = false;
+<<<<<<< HEAD
 $visibleReviews = false;
+=======
+$visibleReviews = [];
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 
 if ($conn) {
     $favoriteQuery = "SELECT p.*,
@@ -32,7 +36,16 @@ if ($conn) {
             LIMIT 4");
     }
 
+<<<<<<< HEAD
     $visibleReviews = mysqli_query($conn, 'SELECT * FROM ulasan WHERE is_visible = 1 ORDER BY created_at DESC LIMIT 4');
+=======
+    $visibleReviewResult = mysqli_query($conn, 'SELECT * FROM ulasan WHERE is_visible = 1 ORDER BY created_at DESC LIMIT 6');
+    if ($visibleReviewResult) {
+        while ($review = mysqli_fetch_assoc($visibleReviewResult)) {
+            $visibleReviews[] = $review;
+        }
+    }
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 }
 ?>
 <!DOCTYPE html>
@@ -151,7 +164,11 @@ if ($conn) {
             </div>
             <a class="btn btn-lihatProduk fs-6" href="pages/produk.php">Lihat Produk ></a>
         </div>
+<<<<<<< HEAD
         <div class="produk-favorite">
+=======
+        <div class="produk-favorite" data-favorite-slider>
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
             <?php if ($favoriteProducts && mysqli_num_rows($favoriteProducts) > 0) : ?>
                 <?php while ($product = mysqli_fetch_assoc($favoriteProducts)) : ?>
                     <?php
@@ -211,6 +228,7 @@ if ($conn) {
             </div>
         </div>
         <div class="ulasan-pelanggan">
+<<<<<<< HEAD
             <div class="row">
                 <?php if ($visibleReviews && mysqli_num_rows($visibleReviews) > 0) : ?>
                     <?php while ($review = mysqli_fetch_assoc($visibleReviews)) : ?>
@@ -229,6 +247,28 @@ if ($conn) {
                     </div>
                 <?php endif; ?>
             </div>
+=======
+            <?php if (count($visibleReviews) > 0) : ?>
+                <div class="ulasan-marquee">
+                    <div class="ulasan-track">
+                        <?php for ($loop = 0; $loop < 2; $loop++) : ?>
+                            <?php foreach ($visibleReviews as $review) : ?>
+                                <div class="review-slide">
+                                    <div class="card" style="width: 20rem;">
+                                        <div class="card-ulasan">
+                                            <h5 class="nama-ulasan"><?= e_user($review['nama_pelanggan']); ?></h5>
+                                            <p class="desc-ulasan fst-italic">"<?= e_user($review['isi_ulasan']); ?>"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            <?php endforeach; ?>
+                        <?php endfor; ?>
+                    </div>
+                </div>
+                <?php else : ?>
+                <div class="empty-favorite-note">Belum ada ulasan yang ditampilkan.</div>
+                <?php endif; ?>
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
         </div>
     </section>
     <!-- Akhir Ulasan -->
@@ -245,9 +285,15 @@ if ($conn) {
             </div>
             <div class="kontak-footer text-white">
                 <h3>Kontak</h3>
+<<<<<<< HEAD
                 <li class="pt-3">083896066373</li>
                 <li class="pt-2">cemalcemiltehlilis@mail.com</li>
                 <li class="pt-2">Jl. Juragan sinda 3 Rt06/01 No.17, <br> Kota Depok, Jawa Barat 16425, Indonesia</li>
+=======
+                <li class="pt-3"><a href="tel:+6285210577818">+62 852-1057-7818</a></li>
+                <li class="pt-2"><a href="mailto:Lilisrohayahati1066@gmail.com">Lilisrohayahati1066@gmail.com</a></li>
+                <li class="pt-2"><a href="https://www.google.com/maps/search/?api=1&query=Jl.%20Juragan%20Sinda%203%20Rt06%2F01%20No.17%2C%20Kota%20Depok%2C%20Jawa%20Barat%2016425%2C%20Indonesia" target="_blank" rel="noopener">Jl. Juragan Sinda 3 Rt06/01 No.17, <br> Kota Depok, Jawa Barat 16425, Indonesia</a></li>
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
             </div>
             <div class="jam-footer text-white">
                 <h3>Jam Operasional</h3>
@@ -277,6 +323,10 @@ if ($conn) {
             select.addEventListener('change', syncPrice);
             syncPrice();
         });
+<<<<<<< HEAD
+=======
+
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     </script>
 </body>
 

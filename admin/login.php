@@ -25,6 +25,12 @@ unset($_SESSION['login_error']);
 
 <body>
     <main class="login-page simple-login">
+<<<<<<< HEAD
+=======
+        <a class="admin-login-back-button" href="../index.php" aria-label="Kembali ke beranda">
+            <img src="../assets/img/icon-back.png" alt="icon back" width="15">
+        </a>
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
         <form class="login-card" action="../process/login_admin.php" method="post">
             <img class="login-logo" src="../assets/img/logo-web.png" alt="Cemal Cemil ala Teh Lilis">
             <h1 class="login-greeting">

@@ -50,7 +50,11 @@
             <span>Ulasan</span>
         </a>
     </nav>
+<<<<<<< HEAD
     <a class="logout-link" href="<?= $baseUrl; ?>/admin/logout.php">
+=======
+    <a class="logout-link" href="<?= $baseUrl; ?>/admin/logout.php" onclick="return confirm('Yakin ingin logout dari admin?');">
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
         <i class="nav-icon nav-icon-logout"></i>
         <span>Logout</span>
     </a>

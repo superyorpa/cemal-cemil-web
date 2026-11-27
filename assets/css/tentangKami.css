@@ -64,6 +64,77 @@
 /* RESPONSIVE MOBILE ABOUT */
 /* ========================= */
 
+<<<<<<< HEAD
+=======
+@media (max-width: 1200px) {
+    .about {
+        padding: 48px 52px;
+    }
+
+    .wrap-about {
+        margin-right: 0;
+        gap: 42px;
+    }
+
+    .tagLine-about h1,
+    .text-about .descOne-about {
+        width: min(100%, 560px);
+    }
+
+    .tagLine-about h1 {
+        font-size: 2.45em;
+    }
+}
+
+@media (max-width: 992px) {
+    .about {
+        padding: 42px 34px;
+    }
+
+    .wrap-about {
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+    }
+
+    .tagLine-about {
+        display: flex;
+        align-items: flex-start !important;
+        gap: 14px;
+        width: min(100%, 680px);
+    }
+
+    .tagLine-about h1 {
+        width: 100%;
+        font-size: 2.2em;
+        line-height: 1.35;
+    }
+
+    .text-about {
+        width: min(100%, 680px);
+    }
+
+    .text-about .descOne-about,
+    .descTwo-about {
+        width: 100%;
+        font-size: 1.05em;
+        line-height: 1.75;
+    }
+
+    .wrap-about img {
+        width: min(100%, 330px);
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .text-aboutTwo {
+        width: min(100%, 680px);
+        margin: 22px auto 0;
+    }
+}
+
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 @media (max-width: 768px) {
 
     .about {
@@ -169,4 +240,8 @@
     .text-aboutTwo a {
         font-size: 0.95em;
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e

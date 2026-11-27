@@ -13,16 +13,32 @@
     display: flex;
     justify-content: space-evenly;
     align-items: center;
+<<<<<<< HEAD
+=======
+    gap: 36px;
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     background-color: #009031;
     padding: 70px 30px;
     border-radius: 15px;
     border: 6px solid #FF9900;
 }
 
+<<<<<<< HEAD
+=======
+.card-kontak .text-kontak {
+    min-width: 0;
+}
+
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 .card-kontak .text-kontak h1 {
     font-family: "Days One", sans-serif;
     font-size: 3.5em;
     color: #fff;
+<<<<<<< HEAD
+=======
+    line-height: 1.15;
+    margin-bottom: 18px;
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 }
 
 .card-kontak .text-kontak h1 span {
@@ -31,8 +47,15 @@
 }
 
 .card-kontak .text-kontak h5 {
+<<<<<<< HEAD
     width: 600px;
     color: #fff;
+=======
+    max-width: 600px;
+    color: #fff;
+    line-height: 1.55;
+    margin-bottom: 16px;
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 }
 
 .card-kontak .text-kontak a {
@@ -40,4 +63,110 @@
     color: #fff;
     font-size: 1.1em;
     font-weight: 600;
+<<<<<<< HEAD
 }
+=======
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.card-kontak .text-kontak a:hover {
+    background-color: #e88700;
+    color: #fff;
+}
+
+.img-kontak {
+    flex: 0 1 360px;
+    display: flex;
+    justify-content: center;
+}
+
+.img-kontak img {
+    width: min(100%, 350px);
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 1200px) {
+    .kontak {
+        padding: 24px 36px;
+    }
+
+    .card-kontak {
+        padding: 58px 34px;
+    }
+
+    .card-kontak .text-kontak h1 {
+        font-size: 3em;
+    }
+
+    .card-kontak .text-kontak h5 {
+        max-width: 520px;
+    }
+}
+
+@media (max-width: 992px) {
+    .kontak {
+        padding: 28px 28px 42px;
+    }
+
+    .card-kontak {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 44px 28px;
+        gap: 24px;
+    }
+
+    .card-kontak .text-kontak h1 {
+        font-size: 2.45em;
+    }
+
+    .card-kontak .text-kontak h5 {
+        max-width: 680px;
+    }
+
+    .img-kontak {
+        flex-basis: auto;
+    }
+
+    .img-kontak img {
+        max-width: 230px;
+    }
+}
+
+@media (max-width: 576px) {
+    .kontak {
+        padding: 22px 16px 34px;
+    }
+
+    .card-kontak {
+        border-width: 4px;
+        border-radius: 18px;
+        padding: 32px 18px;
+    }
+
+    .card-kontak .text-kontak h1 {
+        font-size: 1.8em;
+        line-height: 1.25;
+    }
+
+    .card-kontak .text-kontak h5 {
+        font-size: 1em;
+    }
+
+    .card-kontak .text-kontak a {
+        width: 100%;
+        padding: 11px 16px;
+    }
+
+    .img-kontak img {
+        max-width: 160px;
+    }
+}
+
+@media (max-width: 360px) {
+    .card-kontak .text-kontak h1 {
+        font-size: 1.55em;
+    }
+}
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e

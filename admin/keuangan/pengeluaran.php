@@ -25,10 +25,17 @@ if ($conn) {
     $likeSearch = '%' . $search . '%';
 
     if ($search !== '') {
+<<<<<<< HEAD
         $countStmt = mysqli_prepare($conn, "SELECT COUNT(*) AS total FROM keuangan WHERE jenis = 'pengeluaran' AND keterangan LIKE ?");
         mysqli_stmt_bind_param($countStmt, 's', $likeSearch);
     } else {
         $countStmt = mysqli_prepare($conn, "SELECT COUNT(*) AS total FROM keuangan WHERE jenis = 'pengeluaran'");
+=======
+        $countStmt = mysqli_prepare($conn, "SELECT COUNT(*) AS total FROM laporan WHERE jenis = 'pengeluaran' AND keterangan LIKE ?");
+        mysqli_stmt_bind_param($countStmt, 's', $likeSearch);
+    } else {
+        $countStmt = mysqli_prepare($conn, "SELECT COUNT(*) AS total FROM laporan WHERE jenis = 'pengeluaran'");
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     }
 
     if ($countStmt) {
@@ -39,10 +46,17 @@ if ($conn) {
     }
 
     if ($search !== '') {
+<<<<<<< HEAD
         $sumStmt = mysqli_prepare($conn, "SELECT COALESCE(SUM(nominal), 0) AS total FROM keuangan WHERE jenis = 'pengeluaran' AND keterangan LIKE ?");
         mysqli_stmt_bind_param($sumStmt, 's', $likeSearch);
     } else {
         $sumStmt = mysqli_prepare($conn, "SELECT COALESCE(SUM(nominal), 0) AS total FROM keuangan WHERE jenis = 'pengeluaran'");
+=======
+        $sumStmt = mysqli_prepare($conn, "SELECT COALESCE(SUM(nominal), 0) AS total FROM laporan WHERE jenis = 'pengeluaran' AND keterangan LIKE ?");
+        mysqli_stmt_bind_param($sumStmt, 's', $likeSearch);
+    } else {
+        $sumStmt = mysqli_prepare($conn, "SELECT COALESCE(SUM(nominal), 0) AS total FROM laporan WHERE jenis = 'pengeluaran'");
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     }
 
     if (isset($sumStmt) && $sumStmt) {
@@ -57,10 +71,17 @@ if ($conn) {
     $offset = ($page - 1) * $perPage;
 
     if ($search !== '') {
+<<<<<<< HEAD
         $stmt = mysqli_prepare($conn, "SELECT * FROM keuangan WHERE jenis = 'pengeluaran' AND keterangan LIKE ? ORDER BY tanggal DESC LIMIT ? OFFSET ?");
         mysqli_stmt_bind_param($stmt, 'sii', $likeSearch, $perPage, $offset);
     } else {
         $stmt = mysqli_prepare($conn, "SELECT * FROM keuangan WHERE jenis = 'pengeluaran' ORDER BY tanggal DESC LIMIT ? OFFSET ?");
+=======
+        $stmt = mysqli_prepare($conn, "SELECT id_laporan AS id_keuangan, jenis, tanggal, nominal, keterangan FROM laporan WHERE jenis = 'pengeluaran' AND keterangan LIKE ? ORDER BY tanggal DESC LIMIT ? OFFSET ?");
+        mysqli_stmt_bind_param($stmt, 'sii', $likeSearch, $perPage, $offset);
+    } else {
+        $stmt = mysqli_prepare($conn, "SELECT id_laporan AS id_keuangan, jenis, tanggal, nominal, keterangan FROM laporan WHERE jenis = 'pengeluaran' ORDER BY tanggal DESC LIMIT ? OFFSET ?");
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
         mysqli_stmt_bind_param($stmt, 'ii', $perPage, $offset);
     }
 
@@ -146,6 +167,26 @@ if ($conn) {
                         <div class="expense-crud-side">
                             <b><?= rupiah($row['nominal']); ?></b>
                             <div class="expense-crud-actions">
+<<<<<<< HEAD
+=======
+                                <details class="expense-export-menu">
+                                    <summary>Ekspor</summary>
+                                    <div class="expense-export-options">
+                                        <form method="post" action="<?= $baseUrl; ?>/process/export.php">
+                                            <input type="hidden" name="export_type" value="excel">
+                                            <input type="hidden" name="report_type" value="pengeluaran">
+                                            <input type="hidden" name="id_keuangan" value="<?= e($row['id_keuangan']); ?>">
+                                            <button class="expense-export-option expense-export-excel" type="submit">Excel</button>
+                                        </form>
+                                        <form method="post" action="<?= $baseUrl; ?>/process/export.php" target="_blank">
+                                            <input type="hidden" name="export_type" value="pdf">
+                                            <input type="hidden" name="report_type" value="pengeluaran">
+                                            <input type="hidden" name="id_keuangan" value="<?= e($row['id_keuangan']); ?>">
+                                            <button class="expense-export-option expense-export-pdf" type="submit">Pdf</button>
+                                        </form>
+                                    </div>
+                                </details>
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
                                 <button
                                     class="expense-edit-button"
                                     type="button"
@@ -175,11 +216,14 @@ if ($conn) {
         <?php else : ?>
             <div class="expense-empty-state"><?= $search !== '' ? 'Data tidak ditemukan.' : 'Belum ada data pengeluaran.'; ?></div>
         <?php endif; ?>
+<<<<<<< HEAD
 
         <div class="income-export-actions report-export-actions income-data-export">
             <button class="income-export-button excel-button" type="button" data-export-expense-excel>Ekspor Excel</button>
             <button class="income-export-button pdf-button" type="button" data-export-expense-pdf>Ekspor Pdf</button>
         </div>
+=======
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     </div>
 
     <form action="<?= $baseUrl; ?>/process/keuangan.php" method="post" class="expense-form-card report-expense-form d-none" data-expense-form>
@@ -216,11 +260,14 @@ if ($conn) {
         </div>
     </form>
 
+<<<<<<< HEAD
     <form method="post" action="<?= $baseUrl; ?>/process/export.php" id="export-form" style="display: none;">
         <input type="hidden" name="export_type" id="export_type" value="">
         <input type="hidden" name="report_type" value="pengeluaran">
         <input type="hidden" name="date_from" value="<?= e($dateFrom); ?>">
         <input type="hidden" name="date_to" value="<?= e($dateTo); ?>">
     </form>
+=======
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 </section>
 <?php include __DIR__ . '/../includes/footer.php'; ?>

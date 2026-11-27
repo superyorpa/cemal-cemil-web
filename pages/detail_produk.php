@@ -53,6 +53,10 @@ if ($conn && $idProduk > 0) {
                     <p class="page-subtitle"><?= e_user($product['deskripsi'] ?: 'Camilan rumahan Cemal Cemil ala Teh Lilis.'); ?></p>
                     <form action="../process/keranjang.php" method="post" class="detail-cart-form">
                         <input type="hidden" name="action" value="add">
+<<<<<<< HEAD
+=======
+                        <input type="hidden" name="redirect" value="../pages/detail_produk.php?id=<?= e_user($idProduk); ?>">
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
                         <select class="detail-variant-select" name="id_varian" data-detail-variant>
                             <?php foreach ($variants as $variant) : ?>
                                 <option value="<?= e_user($variant['id_varian']); ?>" data-price="<?= e_user(rupiah_user($variant['harga'])); ?>">

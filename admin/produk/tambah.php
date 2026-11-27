@@ -70,6 +70,10 @@ unset($_SESSION['produk_flash']);
             <button class="variant-add-button" type="button" data-add-variant>+ Tambah Varian</button>
         </div>
         <div class="form-actions">
+<<<<<<< HEAD
+=======
+            <a class="cancel-product-button" href="index.php">Batal</a>
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
             <button class="save-product-button" type="submit">Simpan</button>
         </div>
     </form>

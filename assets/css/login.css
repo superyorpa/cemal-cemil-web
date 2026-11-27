@@ -15,6 +15,11 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+<<<<<<< HEAD
+=======
+    position: relative;
+    padding: 40px 20px;
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 }
 
 /* Card login */
@@ -25,6 +30,31 @@ body {
     padding: 28px 55px 35px;
     border-radius: 15px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+<<<<<<< HEAD
+=======
+    position: relative;
+}
+
+.login-back-button {
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 1px solid #FF9900;
+    background: #00923f;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    z-index: 10;
+}
+
+.login-back-button:hover {
+    background-color: #007d2a;
+    color: #ffffff;
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 }
 
 /* Logo */
@@ -174,11 +204,34 @@ form .btn-login:hover {
 
 /* Responsive */
 @media (max-width: 480px) {
+<<<<<<< HEAD
+=======
+    .login-wrapper {
+        align-items: flex-start;
+        padding: 35px 20px;
+    }
+
+    .login-back-button {
+        top: 20px;
+        left: 20px;
+        width: 45px;
+        height: 45px;
+    }
+
+    .login-back-button img {
+        width: 13px;
+    }
+
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     .login-card {
         width: 100%;
         min-height: 100vh;
         border-radius: 0;
+<<<<<<< HEAD
         padding: 35px 45px;
+=======
+        padding: 85px 45px 35px;
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
     }
 
     .logo {

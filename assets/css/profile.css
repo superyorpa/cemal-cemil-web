@@ -23,6 +23,7 @@ body {
     left: 35px;
     width: 55px;
     height: 55px;
+<<<<<<< HEAD
     background-color: #009031;
     color: #ffffff;
     border-radius: 50%;
@@ -33,6 +34,17 @@ body {
     font-size: 16px;
     border: 1.5px solid #ff9900;
     z-index: 999;
+=======
+    border: 1px solid #FF9900;
+    background: #00923f;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border: 1.5px solid #ff9900;
+    z-index: 10;
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 }
 
 .btn-back:hover {

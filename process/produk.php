@@ -122,7 +122,11 @@ function sync_variants($conn, $idProduk, array $variants)
 {
     $keptIds = [];
     $updateStmt = mysqli_prepare($conn, 'UPDATE varian_produk SET berat = ?, harga = ? WHERE id_varian = ? AND id_produk = ?');
+<<<<<<< HEAD
     $insertStmt = mysqli_prepare($conn, 'INSERT INTO varian_produk (id_produk, berat, harga, stok) VALUES (?, ?, ?, 0)');
+=======
+    $insertStmt = mysqli_prepare($conn, 'INSERT INTO varian_produk (id_produk, berat, harga) VALUES (?, ?, ?)');
+>>>>>>> f18eba0710c230737a1cba98498b6213b83e4f8e
 
     foreach ($variants as $variant) {
         if ($variant['id_varian'] > 0) {
