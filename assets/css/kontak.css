@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+.kontak {
+    padding: 20px 50px;
+}
+
+.card-kontak {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #009031;
+    padding: 70px 30px;
+    border-radius: 15px;
+    border: 6px solid #FF9900;
+}
+
+.card-kontak .text-kontak h1 {
+    font-family: "Days One", sans-serif;
+    font-size: 3.5em;
+    color: #fff;
+}
+
+.card-kontak .text-kontak h1 span {
+    font-family: "Days One", sans-serif;
+    color: #FF9900;
+}
+
+.card-kontak .text-kontak h5 {
+    width: 600px;
+    color: #fff;
+}
+
+.card-kontak .text-kontak a {
+    background-color: #FF9900;
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: 600;
+}
